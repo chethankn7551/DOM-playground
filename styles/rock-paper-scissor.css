@@ -1,0 +1,41 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: arial;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.move-btn {
+    background: none;
+    border: 3px solid white;
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.js-result {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.move-icon {
+    height: 60px;
+    width: 60px;
+}
+
+.reset-btn, .auto-play-btn {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
